@@ -63,6 +63,23 @@ Objects
      - string  
      - The source of the request, either an api or a user 
 
+.. list-table:: **Issue Link**
+   :widths: 25 10 55
+   :header-rows: 1
+
+   * - Name        
+     - Type           
+     - Description
+   * - url     
+     - string  
+     - The url of the ticket
+   * - issue_key   
+     - string  
+     - Text to be displayed
+   * - source   
+     - source_object  
+     - The source of the edit
+
 
 
 Endpoints
