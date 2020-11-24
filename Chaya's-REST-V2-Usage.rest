@@ -1,7 +1,7 @@
 Task Annotations 
 ----
 
-Task Annotations he hosts resource defines a running machine instance in Evergreen.
+Task Annotations give users more context about task failures.
 
 Objects
 ~~~~~~~
@@ -13,27 +13,27 @@ Objects
    * - Name        
      - Type           
      - Description
-   * - host_id     
+   * - id    
      - string  
-     - Unique identifier of a specific host
-   * - distro   
-     - distro_info  
-     - Object containing information about the distro type of this host
-   * - started_by       
+     - Unique identifier of this task annotation
+   * - task_id  
      - string  
-     - Name of the process or user that started this host
-   * - host_type  
-     - string  
-     - The instance type requested for the provider, primarily used for ec2 dynamic hosts
-   * - user  
-     - string
-     - The user associated with this host. Set if this host was spawned for a specific user
-   * - status  
-     - string
-     - The current state of the host 
-   * - running_task
-     - task_info
-     - Object containing information about the task the host is currently running
+     - Identifier of the task that this annotation is for
+   * - task_execution       
+     - int  
+     - The number of the execution of the task that the annotation is for
+   * - metadata  
+     - map[string]interface{}  
+     - Structured data about the task. Since this is user-given json data, the structure can differ between annotations
+   * - note  
+     - note_object
+     - Comment about the failure
+   * - issues  
+     - [IssueLink]
+     - Links to tickets definitely related 
+   * - suspected_issues
+     - [IssueLink]
+     - Links to tickets possibly related
 
 .. list-table:: **Distro Info**
    :widths: 25 10 55
