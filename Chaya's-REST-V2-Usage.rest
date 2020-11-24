@@ -61,7 +61,7 @@ Objects
      - The time of the edit
    * - requester   
      - string  
-     - The source of the request, either an api or a user 
+     - The source of the request (api or ui)
 
 .. list-table:: **Issue Link**
    :widths: 25 10 55
