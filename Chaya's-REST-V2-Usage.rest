@@ -13,9 +13,6 @@ Objects
    * - Name        
      - Type           
      - Description
-   * - id    
-     - string  
-     - Unique identifier of this task annotation
    * - task_id  
      - string  
      - Identifier of the task that this annotation is for
@@ -27,50 +24,45 @@ Objects
      - Structured data about the task. Since this is user-given json data, the structure can differ between annotations
    * - note  
      - note_object
-     - Comment about the failure
+     - Comment about the task failure
    * - issues  
-     - [IssueLink]
+     - []issue_link
      - Links to tickets definitely related 
    * - suspected_issues
-     - [IssueLink]
+     - []issue_link
      - Links to tickets possibly related
 
-.. list-table:: **Distro Info**
+.. list-table:: **Note**
    :widths: 25 10 55
    :header-rows: 1
 
    * - Name        
      - Type           
      - Description
-   * - distro_id     
+   * - message     
      - string  
-     - Unique Identifier of this distro. Can be used to fetch more informaiton about this distro
-   * - provider   
-     - string  
-     - The service which provides this type of machine
+     - Comment about the task failure 
+   * - source   
+     - source_object  
+     - The source of the note
 
-.. list-table:: **Task Info**
+.. list-table:: **Source**
    :widths: 25 10 55
    :header-rows: 1
 
    * - Name        
      - Type           
      - Description
-   * - task_id     
+   * - author     
      - string  
-     - Unique Identifier of this task. Can be used to fetch more informaiton about this task
-   * - name   
-     - string  
-     - The name of this task
-   * - dispatch_time   
+     - The author of the edit
+   * - time   
      - time  
-     - Time that this task was dispatched to this host
-   * - version_id
+     - The time of the edit
+   * - requester   
      - string  
-     - Unique identifier for the version of the project that this task is run as part of
-   * - build_id
-     - string  
-     - Unique identifier for the build of the project that this task is run as part of
+     - The source of the request, either an api or a user 
+
 
 
 Endpoints
