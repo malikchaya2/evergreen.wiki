@@ -1,7 +1,7 @@
 Task Annotations 
 ----
 
-The hosts resource defines a running machine instance in Evergreen.
+Task Annotations he hosts resource defines a running machine instance in Evergreen.
 
 Objects
 ~~~~~~~
