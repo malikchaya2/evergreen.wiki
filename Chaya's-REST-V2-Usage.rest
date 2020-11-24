@@ -128,9 +128,9 @@ Creates a task annotation, or updates an existing task annotation, overwriting t
      },
      "issues" [
          {
-        "url": "https://link.com",
-        "issue_key": "link-1234"
-     },
+            "url": "https://link.com",
+            "issue_key": "link-1234"
+         },
      ]
    }
 
