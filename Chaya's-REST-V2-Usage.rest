@@ -85,14 +85,14 @@ Objects
 Endpoints
 ~~~~~~~~~
 
-Fetch All Hosts
+Fetch Task Annotations
 ```````````````
 
 ::
 
- GET /hosts
+ GET /tasks/<task_id>/annotations
 
-Returns a paginated list of all hosts in Evergreen
+Returns the latest annotation for the given task
 
 .. list-table:: **Parameters**
    :widths: 25 10 55
@@ -101,15 +101,13 @@ Returns a paginated list of all hosts in Evergreen
    * - Name        
      - Type           
      - Description
-   * - start_at     
-     - string   
-     - Optional. The identifier of the host to start at in the pagination
-   * - limit       
+   * - fetch_all_executions     
+     - boolean   
+     - Optional. Fetches annotations for all executions of the task if they are available
+   * - execution       
      - int   
-     - Optional. The number of hosts to be returned per page of pagination. Defaults to 100
-   * - status       
-     - string   
-     - Optional. A status of host to limit the results to
+     - 	Optional. The 0-based number corresponding to the execution of the task the annotation is associated with. Defaults to the latest execution. 
+
 
 Fetch Hosts Spawned By User
 ```````````````````````````
