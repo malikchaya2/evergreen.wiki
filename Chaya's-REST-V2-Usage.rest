@@ -6,7 +6,7 @@ Task Annotations give users more context about task failures.
 Objects
 ~~~~~~~
 
-.. list-table:: **Host**
+.. list-table:: **Annotation**
    :widths: 25 10 55
    :header-rows: 1
 
