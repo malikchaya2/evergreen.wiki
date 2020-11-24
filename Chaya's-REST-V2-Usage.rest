@@ -124,9 +124,8 @@ Creates a task annotation, or updates an existing task annotation, overwriting t
      "task_id": "my_task_id",
      "note": {
         "message": "this is a note about my_task_id's failure",
-        "project_patches": 10
      },
-     "issues" [
+     "issues":[
          {
             "url": "https://link.com",
             "issue_key": "link-1234"
