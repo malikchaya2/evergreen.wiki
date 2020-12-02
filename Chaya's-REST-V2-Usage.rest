@@ -92,7 +92,7 @@ Fetch Task Annotations
 
  GET /tasks/<task_id>/annotations
 
-Returns the latest annotation for the given task, or null if there are no annotations. 
+Returns a list containing the latest annotation for the given task, or null if there are no annotations.
 
 .. list-table:: **Parameters**
    :widths: 25 10 55
